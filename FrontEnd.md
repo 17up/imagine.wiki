@@ -25,5 +25,8 @@ git clone https://github.com/LearnBoost/stylus.git Stylus
 
 ### Jade
 
-> [Command](http://jade-lang.com/command-line/)
+[Command](http://jade-lang.com/command-line/)
 
+### Hem
+
+> hem server -d
