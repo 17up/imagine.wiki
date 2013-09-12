@@ -1,6 +1,6 @@
 ### SpineJs
 
-[Start](http://spinejs.com/docs/started)
+> [Start](http://spinejs.com/docs/started)
 
 > Uninstall NodeJs
 
@@ -25,8 +25,8 @@ git clone https://github.com/LearnBoost/stylus.git Stylus
 
 ### Jade
 
-[Command](http://jade-lang.com/command-line/)
+> [Command](http://jade-lang.com/command-line/)
 
 ### Hem
 
-> hem server -d
+`hem server -d`
