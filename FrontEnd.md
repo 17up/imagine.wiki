@@ -22,3 +22,8 @@ git clone git://github.com/jashkenas/coffee-script-tmbundle CoffeeScript
 git clone https://github.com/miksago/jade-tmbundle.git Jade
 git clone https://github.com/LearnBoost/stylus.git Stylus
 ```
+
+### Jade
+
+> [Command](http://jade-lang.com/command-line/)
+
