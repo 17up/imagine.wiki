@@ -30,3 +30,7 @@ git clone https://github.com/LearnBoost/stylus.git Stylus
 ### Hem
 
 `hem server -d`
+
+### Coffeescript
+
+`'b' of {a:1,b:2}`
