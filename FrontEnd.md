@@ -25,6 +25,8 @@ git clone https://github.com/LearnBoost/stylus.git Stylus
 
 [mixin](http://tjholowaychuk.com/post/7590787973/jade-mixins-includes)
 
+`jade src/index.jade -o public`
+
 ### Hem
 
 `hem server -d`
