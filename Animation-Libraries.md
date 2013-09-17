@@ -5,3 +5,7 @@
 [animatable](http://leaverou.github.io/animatable/)
 
 [Modal](http://tympanus.net/Development/ModalWindowEffects/)
+
+[ladda loading](http://lab.hakim.se/ladda/)
+
+[Mobile Slide](http://lab.hakim.se/kontext/)
