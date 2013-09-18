@@ -1,0 +1,1 @@
+[FullScreen AutoGrow](https://github.com/burakson/fseditor)
