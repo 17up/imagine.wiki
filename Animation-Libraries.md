@@ -10,4 +10,3 @@
 
 [Mobile Slide](http://lab.hakim.se/kontext/)
 
-[svgjs](http://svgjs.com/)
