@@ -31,6 +31,11 @@ git clone https://github.com/LearnBoost/stylus.git Stylus
 
 `hem server -d`
 
+compress css
+`npm install clean-css -g`
+
+`cleancss -o style.min.css style.css`
+
 ### Coffeescript
 
 `'b' of {a:1,b:2}`
