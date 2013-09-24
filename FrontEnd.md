@@ -47,3 +47,12 @@ compress css
 ### Coffeescript
 
 `'b' of {a:1,b:2}`
+
+### Stylus
+
+不同高度的图片垂直居中 [vertical](http://www.student.oulu.fi/~laurirai/www/css/middle/)
+```
+div {position:relative;}
+img {position:absolute;top:0;bottom:0;margin:auto;}
+.image {min-height:50px}
+```
