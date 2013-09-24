@@ -21,6 +21,14 @@ git clone https://github.com/miksago/jade-tmbundle.git Jade
 git clone https://github.com/LearnBoost/stylus.git Stylus
 ```
 
+> Model fetch
+
+```
+Member.fetch
+error: (e) ->
+console.log e.status
+```
+
 ### Jade [Command](http://jade-lang.com/command-line/)
 
 [mixin](http://tjholowaychuk.com/post/7590787973/jade-mixins-includes)
