@@ -10,3 +10,6 @@
 
 [Mobile Slide](http://lab.hakim.se/kontext/)
 
+[fancy button](http://codepen.io/bartekd/full/qFsDf)
+
+[html5 bookmark](http://www.html5bookmarks.com/)
