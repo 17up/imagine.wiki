@@ -6,3 +6,7 @@
   src: local('Pacifico Regular'), local('Pacifico-Regular'), url(http://themes.googleusercontent.com/static/fonts/pacifico/v4/yunJt0R8tCvMyj_V4xSjafesZW2xOQ-xsNqO47m55DA.woff) format('woff');
 }
 ```
+
+> [MFG Icon](http://mfglabs.github.io/mfglabs-iconset/)
+
+> [Font-Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
