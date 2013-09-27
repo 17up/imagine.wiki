@@ -56,3 +56,6 @@ div {position:relative;}
 img {position:absolute;top:0;bottom:0;margin:auto;}
 .image {min-height:50px}
 ```
+
+mobile safari tap highlight
+`-webkit-tap-highlight-color rgba(0,0,0,0)`
