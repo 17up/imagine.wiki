@@ -10,3 +10,5 @@
 > [MFG Icon](http://mfglabs.github.io/mfglabs-iconset/)
 
 > [Font-Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
+
+> [ionicons](http://ionicons.com/)
