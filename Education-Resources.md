@@ -15,3 +15,5 @@
 [可汗学院](https://www.khanacademy.org)
 
 [计算机类学科教案](http://www.teaching-materials.org/)
+
+[CoffeeScript CookBook](http://coffeescriptcookbook.com/)
