@@ -17,3 +17,5 @@
 [计算机类学科教案](http://www.teaching-materials.org/)
 
 [CoffeeScript CookBook](http://coffeescriptcookbook.com/)
+
+[Stanford NLP](http://nlp.stanford.edu/research.shtml)
